@@ -1,0 +1,87 @@
+
+table, th, td {
+  border:1px solid #D4AF37;
+  font-size: 20px;
+  table-layout: fixed;
+}
+
+th, td {
+  width: 50px;
+}
+
+table {
+  width: 50%;
+}
+
+.heading {
+  width: 100px;
+}
+
+div {
+  height: 100%;
+}
+
+body {
+  color: #D4AF37;
+  background-color: #3f554c; /* Your base color */
+  background-image: linear-gradient(rgba(139, 0, 0, 0.6), rgba(139, 0, 0, 0.6)), url('/static/background.jpg');
+  background-repeat: repeat;
+  background-size: 600px 600px; /* Adjust size to make it tile more densely */
+  background-position: top left;
+  text-align: center;
+  width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+p {
+  font-family: sans-serif;
+
+}
+
+label {
+  font-size: 30px;
+}
+
+button, select, input{
+  background-color: #0B0B0B;
+  color: #D4AF37;
+  font-size: 25px;
+  margin-top: 10px;
+}
+
+h1 {
+  font-family: "Bebas Neue";
+  font-size: 50px;
+}
+
+.time {
+  text-align: center;
+  padding-top: 50px;
+  font-size: 20px;
+}
+
+.time input[type="submit"] {
+ margin-top: 20px;
+ font-size: 20px;
+}
+
+.time input[type="number"] {
+ margin-top: 20px;
+ font-size: 20px;
+}
+
+h4 {
+  border-bottom: #0B0B0B;
+  border: 2px;
+}
+
+form {
+  padding-top: 0px;
+  padding-bottom: 20px;
+}
+
+.correct {
+  font-size: 30px;
+  font-weight: bold;
+}

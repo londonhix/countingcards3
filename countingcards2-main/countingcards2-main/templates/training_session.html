@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Training Session</title>
+    <script>
+        setTimeout(() => {
+            window.location.href = "{{ url_for('training_session') }}";
+        }, {{ interval * 1000 }});
+    </script>
+</head>
+<body>
+    <h1>Training Mode</h1>
+    <img src="{{ url_for('static', filename='cards/' + card + '.png') }}" alt="{{ card }}" width="150">
+    <form method="get" action="{{ url_for('training_guess') }}">
+        <button type="submit">End Round</button>
+    </form>
+</body>
+</html>

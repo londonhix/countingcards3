@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+  </head>
+  <h1>Learn the {{system}} counting system </h1>
+<h2>Step 1: Assign a value to each card</h2>
+<p>As each card is dealt, you either add 1, subtract 1, or do nothing based off each card's value</p>
+{% if system == 'Hi-Lo' %}
+  <table>
+    <tr>
+      <th class="heading">Card</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+      <th>10</th>
+      <th>J</th>
+      <th>Q</th>
+      <th>K</th>
+      <th>A</th>
+    </tr>
+    <tr>
+      <td class="heading">Card Value</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+    </tr>
+  </table>
+{% endif %}
+
+{% if system == 'KO' %}
+  <table>
+    <tr>
+      <th class="heading">Card</th>
+      <th>2</th>
+      <th>3</th>
+      <th>4</th>
+      <th>5</th>
+      <th>6</th>
+      <th>7</th>
+      <th>8</th>
+      <th>9</th>
+      <th>10</th>
+      <th>J</th>
+      <th>Q</th>
+      <th>K</th>
+      <th>A</th>
+    </tr>
+    <tr>
+      <td class="heading">Card Value</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>1</td>
+      <td>0</td>
+      <td>0</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+      <td>-1</td>
+    </tr>
+  </table>
+{% endif %}
+
+<h2>Step 2: The Running Count</h2>
+<p>Keep a running count by adding or subtracting the value of every card dealt, as each card is dealt we will update our "running count" with the new information given</p>
+
+
+<h2>Step 3: Adjusting your bets based off the running count</h2>
+<p>A positive running count indicates that there are more higher cards (10's and Aces), this favours the player because you're more likely to hit blackjack. Whereas a negative running count favours the dealer.</p>
+<br>
+
+<form method="get" action="{{ url_for('reset') }}">
+      <button type="submit">Home</button>
+    </form>
+</html>

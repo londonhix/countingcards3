@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Card Draw</title>
+</head>
+<body>
+    <h1>You drew: {{ card.replace('_', ' ').title() }}</h1>
+    <img src="{{ url_for('static', filename='cards/' + card + '.png') }}" alt="{{ card }}" width="150">
+
+    <div class="info">
+        <p>Counting System: <strong>{{ system }}</strong></p>
+        <p>Card Value: <strong>{{ session.history[-1].value }}</strong></p>
+        <p>Running Count: <strong>{{ count }}</strong></p>
+        <p>Advice: <em>{{ advice }}</em></p>
+    </div>
+
+    <form method="post" action="{{ url_for('round') }}">
+        <button type="submit">Draw Another Card</button>
+    </form>
+
+    <form method="get" action="{{ url_for('reset') }}">
+        <button type="submit">Home</button>
+    </form>
+
+</body>
+</html>

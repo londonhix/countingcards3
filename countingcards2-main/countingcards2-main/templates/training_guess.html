@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <title>Your Count Guess</title>
+</head>
+<body>
+    <h1>Round Complete</h1>
+    <p>Enter your guess for the final count:</p>
+    <form method="post" action="{{ url_for('training_end') }}">
+        <input type="number" name="guess" required>
+        <br>
+        <button type="submit">Submit Guess</button>
+    </form>
+</body>
+</html>
